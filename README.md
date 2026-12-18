@@ -1,4 +1,4 @@
-# nothing-phone-wallpapers
+niby# nothing-phone-wallpapers
 # Nothing Phone Wallpapers
 
 A minimalist interactive wallpaper app inspired by the **Nothing Phone** aesthetic, featuring clean dark compositions, sharp typography, and live interactive wallpapers for home and lock screens.
@@ -57,6 +57,4 @@ This project is actively evolving on GitHub:
 
 ## Media Notes
 
-* **Images (`.png`, `.jpg`, `.webp`):** Easy to store in the repo (e.g., under `screenshots/`) and display directly in `README.md`.
-* **Videos & GIFs (`.mp4`, `.gif`):** You can upload videos via releases/issues or link to them, while converting short interactive clips into a **GIF** works great when you want motion to play directly inside `README.md`.
-* **Asset Rights:** Make sure all wallpapers, icons, and interactive assets included or linked in the project are original, licensed for use, or properly cleared.
+
